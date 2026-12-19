@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I’m **Khalil Muhammad Mirza** — a Full-Stack Developer & Systems Architect with **12+ years** building and scaling complex web applications across fintech, healthcare, e-commerce, manufacturing, and enterprise. I specialize in backend-heavy systems, ERP & supply-chain platforms, workflow automation, AI-integrated products, VOIP, and deep API/EDI integrations.
+I’m **Khalil Muhammad** — a Full-Stack Developer & Systems Architect with **12+ years** building and scaling complex web applications across fintech, healthcare, e-commerce, manufacturing, and enterprise. I specialize in backend-heavy systems, ERP & supply-chain platforms, workflow automation, AI-integrated products, VOIP, and deep API/EDI integrations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-khalilmohammad.com-0A9396?style=for-the-badge)](https://www.khalilmohammad.com)
 [![Upwork](https://img.shields.io/badge/Upwork-Top%20Rated%20·%20%24650K%2B-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/khalilmohammad)
